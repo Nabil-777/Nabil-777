@@ -24,6 +24,6 @@ Software Engineer combining a rigorous academic background in mathematics with i
 
 ## Professional Links
 
-- [LinkedIn](#)
-- [Portfolio](#)
-- [Email](#)
+- LinkedIn: *(add your LinkedIn URL)*
+- Portfolio: *(add your portfolio URL)*
+- Email: *(add your professional email or `mailto:` link)*
