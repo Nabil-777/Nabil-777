@@ -32,12 +32,12 @@
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Nabil-777&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&ring_color=00BABC&title_color=00BABC" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nabil-777&theme=tokyonight&hide_border=true&background=0D1117&ring=00BABC&fire=00BABC&currStreakNum=00BABC" alt="GitHub Streak" width="48%" />
+  <!-- <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nabil-777&theme=tokyonight&hide_border=true&background=0D1117&ring=00BABC&fire=00BABC&currStreakNum=00BABC" alt="GitHub Streak" width="48%" /> -->
 </div>
 
-<!-- <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nabil-777&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00BABC" alt="Top Languages" width="48%" />
-</div>  -->
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nabil777&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00BABC" alt="Top Languages" width="48%" />
+</div>  
 
 <hr>
 
