@@ -27,7 +27,9 @@
 | **[42 Systems & DevOps](https://github.com/Nabil-777/IRC)** | Non-blocking Linux `epoll()` C++98 IRC server ([IRC](https://github.com/Nabil-777/IRC)) & hardened TLS-only custom Docker LEMP stack ([INCEPTION](https://github.com/Nabil-777/INCEPTION)) | `C++98` `epoll` `Docker` `NGINX TLS` `Linux` | [IRC](https://github.com/Nabil-777/IRC) · [INCEPTION](https://github.com/Nabil-777/INCEPTION) |
 
 **Also Built:**
-- **[CV Translator](https://github.com/Nabil-777/cvtranslator)** — Format-preserving EN ⇄ FR PDF CV translator with PyMuPDF non-destructive rendering, FastAPI studio UI & pytest suite.
+- **[VaultOffload](https://github.com/Nabil-777/vault-offload)** — Zero-server native iOS Swift 6 / SwiftUI storage offload vault with streaming `VOF1` AES-256-GCM encryption, HKDF-SHA256 nonces, biometric Keychain, OAuth2 PKCE & automated macOS `.ipa` CI.
+- **[Snow Crash (16/16)](https://github.com/Nabil-777/snow_crash)** — Full 42 Network Linux security & privilege-escalation research (11 mandatory + 5 bonus): ELF/WASM RE, Python/WASI sandbox escapes, IPC flaws & `CAP_SYS_MODULE` ring-0 kernel module cred override.
+- **[CV Translator](https://github.com/Nabil-777/cvtranslator)** — Format-preserving EN ⇄ FR PDF CV translator with PyMuPDF non-destructive rendering, FastAPI studio UI & pytest CI suite.
 - **3D Interactive WebGL Portfolios** — Bespoke Astro + Three.js interactive builds: **[Solo Leveling Hunter HUD](https://solo-leveling-portfolio-olive.vercel.app)** ([Repo](https://github.com/Nabil-777/solo-leveling-portfolio)) · **[Grand Line 3D Collector Poster](https://grand-line-poster.vercel.app)** ([Repo](https://github.com/Nabil-777/grand-line-poster)).
 - **[FMPO S7 MedPrep Studio](https://github.com/Nabil-777/fmpo-s7-medprep)** — Medical exam simulator, clinical case engine & OCR course hub (`Python`, `Docker`).
 
